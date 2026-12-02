@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="style.css" />
     <title>revi | Home</title>
 </head>
 
@@ -17,16 +17,15 @@
             rev<span class="wifi-i">ı<svg class="wifi-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 18.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm-4.24-2.74a6 6 0 0 1 8.48 0l1.42-1.42a8 8 0 0 0-11.32 0l1.42 1.42zm-2.83-2.83a10 10 0 0 1 14.14 0l1.41-1.41a12 12 0 0 0-16.96 0l1.41 1.41z"/></svg></span><span class="accent-dot">.</span>
         </a>
         <ul>
-            <li><a href="/">Home</a></li>
+            <li><a href="/" class="nav-cta">Home</a></li>
             <li><a href="/about">About</a></li>
             <li><a href="/services">Services</a></li>
-            <li><a href="/contact" class="nav-cta">Contact</a></li>
+            <li><a href="/contact">Contact</a></li>
         </ul>
     </nav>
 
     <header class="hero">
         <img class="hero-img" src="assets/hero.jpg" alt="" aria-hidden="true">
-        <div class="hero-grid-overlay"></div>
 
         <div class="hero-card">
             <div class="status-badge">
@@ -42,6 +41,90 @@
             </div>
         </div>
     </header>
+
+    <main class="content-wrapper">
+        
+        <section class="card card-full">
+            <div>
+                <h2>Featured Overview</h2>
+                <p>Use this full-width card for a longer introduction, a featured announcement, or an overview of your workflow. Because it uses <code>.card-full</code>, it spans the exact width of your navbar and hero card.</p>
+            </div>
+            <div>
+                <a href="/about" class="btn btn-secondary">Read More</a>
+            </div>
+        </section>
+
+        <article class="card">
+            <div>
+                <h3>Side-by-Side Card A</h3>
+                <p>Great for breaking down two core services, skills, or quick highlights next to each other.</p>
+            </div>
+            <div>
+                <a href="/services" class="btn btn-primary">View Details</a>
+            </div>
+        </article>
+
+        <article class="card">
+            <div>
+                <h3>Side-by-Side Card B</h3>
+                <p>Automatically aligns to the same height as its neighbor and stacks cleanly on smaller screens.</p>
+            </div>
+            <div>
+                <a href="/contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </article>
+
+        <article class="card card-media">
+            <img src="assets/project-preview.jpg" alt="Project preview">
+            <div class="card-media-body">
+                <h3>Project with Preview</h3>
+                <p>Showcase visual work, screenshots, or illustrations with an edge-to-edge header image.</p>
+                <div class="card-media-actions">
+                    <a href="/projects/1" class="btn btn-primary">Live Demo</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card card-media">
+            <img src="assets/project-preview-2.jpg" alt="Second project preview">
+            <div class="card-media-body">
+                <h3>Another Visual Card</h3>
+                <p>Keep your image aspect ratios similar so the two picture cards stay balanced side by side.</p>
+                <div class="card-media-actions">
+                    <a href="/projects/2" class="btn btn-secondary">Source Code</a>
+                </div>
+            </div>
+        </article>
+
+        <a href="/project-alpha" class="card card-link">
+            <div>
+                <div class="card-link-header">
+                    <h3>Project Alpha</h3>
+                </div>
+                <p>The entire card acts as a clickable button—ideal for linking straight to projects or repos.</p>
+            </div>
+        </a>
+
+        <a href="/project-beta" class="card card-link">
+            <div>
+                <div class="card-link-header">
+                    <h3>Project Beta</h3>
+                </div>
+                <p>Hovering highlights the border and nudges the arrow in the corner.</p>
+            </div>
+        </a>
+
+        <section class="card card-full">
+            <div>
+                <h2>Featured Overview</h2>
+                <p>Use this full-width card for a longer introduction, a featured announcement, or an overview of your workflow. Because it uses <code>.card-full</code>, it spans the exact width of your navbar and hero card.</p>
+            </div>
+            <div>
+                <a href="/about" class="btn btn-secondary">Read More</a>
+            </div>
+        </section>
+
+    </main>
 </body>
 
 </html>
