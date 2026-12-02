@@ -59,6 +59,10 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
+article.legal-document {
+    margin-top: 36px;
+}
+
 .site-nav {
     position: fixed;
     top: 16px;
